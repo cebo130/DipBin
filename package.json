@@ -1,0 +1,53 @@
+{
+  "name": "dipbin",
+  "version": "1.0.0",
+  "description": "Intelligent Storage Management for MacBook",
+  "main": "main.js",
+  "scripts": {
+    "start": "webpack && electron .",
+    "build": "webpack",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "keywords": [
+    "storage",
+    "cleaner",
+    "disk",
+    "analyzer"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "build": {
+    "appId": "com.dipbin.app",
+    "productName": "DipBin",
+    "mac": {
+      "category": "public.app-category.utilities",
+      "icon": "build/icon.icns"
+    },
+    "files": [
+      "dist/**/*",
+      "main.js",
+      "preload.js",
+      "public/**/*"
+    ]
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "@babel/preset-react": "^7.27.1",
+    "babel-loader": "^10.0.0",
+    "css-loader": "^7.1.2",
+    "electron": "^38.2.2",
+    "electron-builder": "^26.0.12",
+    "file-loader": "^6.2.0",
+    "html-webpack-plugin": "^5.6.4",
+    "style-loader": "^4.0.0",
+    "url-loader": "^4.1.1",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
